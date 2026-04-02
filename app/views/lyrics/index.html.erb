@@ -17,8 +17,10 @@
 <tbody>
 <% @lyrics.each do |lyric| %>
   <tr>
-    <td><%= link_to(lyric.song.rank, lyric) %></td>     
-    <td><%= lyric.song.name %></td>    
+    <%# <td><%= link_to(lyric.song.rank, lyric) </td>      %>
+    <%# <td><%= lyric.song.name </td>     %>
+    <td><%= link_to(lyric.song&.rank, lyric) %></td>     
+    <td><%= lyric.song&.name %></td>    
     <td><%= truncate(lyric.content, length: 40) %></td>
   </tr>
 <% end %>
