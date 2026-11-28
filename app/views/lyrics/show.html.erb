@@ -14,7 +14,7 @@
         	<button id="switcher-small">Smaller</button>
       	</div>
   		<h1 class="header-1">
-  			<%= @lyric.song.name %>
+  			<%= @lyric.song&.name || 'Missing song' %>
 		</h1>
 		</br>	
 		</br>		

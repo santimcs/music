@@ -4,7 +4,7 @@ class LyricsController < ApplicationController
   # GET /lyrics
   # GET /lyrics.json
   def index
-    @lyrics = Lyric.all
+    @lyrics = Lyric.includes(:song).all
   end
 
   # GET /lyrics/1

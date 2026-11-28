@@ -19,8 +19,8 @@
   <tr>
     <%# <td><%= link_to(lyric.song.rank, lyric) </td>      %>
     <%# <td><%= lyric.song.name </td>     %>
-    <td><%= link_to(lyric.song&.rank, lyric) %></td>     
-    <td><%= lyric.song&.name %></td>    
+    <td><%= link_to(lyric.song&.rank || '-', lyric) %></td>     
+    <td><%= lyric.song&.name || 'Missing song' %></td>    
     <td><%= truncate(lyric.content, length: 40) %></td>
   </tr>
 <% end %>
